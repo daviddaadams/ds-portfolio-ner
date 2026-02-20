@@ -1,0 +1,414 @@
+[
+  {
+    "text": "Apple Inc. reported revenue of $117.2 billion in Q1 2024.",
+    "entities": [
+      {"start": 0, "end": 10, "label": "COMPANY"},
+      {"start": 31, "end": 44, "label": "MONEY"},
+      {"start": 48, "end": 55, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Microsoft launched Windows 11 on October 5, 2021.",
+    "entities": [
+      {"start": 0, "end": 9, "label": "COMPANY"},
+      {"start": 18, "end": 28, "label": "PRODUCT"},
+      {"start": 32, "end": 48, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Tesla's Model 3 starts at $40,240 as of January 2024.",
+    "entities": [
+      {"start": 0, "end": 5, "label": "COMPANY"},
+      {"start": 8, "end": 15, "label": "PRODUCT"},
+      {"start": 26, "end": 33, "label": "MONEY"},
+      {"start": 41, "end": 53, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Amazon Web Services generated $25.04 billion in revenue during Q4 2023.",
+    "entities": [
+      {"start": 0, "end": 20, "label": "COMPANY"},
+      {"start": 30, "end": 43, "label": "MONEY"},
+      {"start": 62, "end": 69, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Google announced the Pixel 8 Pro at a price of $999 in October 2023.",
+    "entities": [
+      {"start": 0, "end": 6, "label": "COMPANY"},
+      {"start": 21, "end": 31, "label": "PRODUCT"},
+      {"start": 47, "end": 51, "label": "MONEY"},
+      {"start": 55, "end": 67, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Netflix raised its subscription price to $15.99 per month starting February 2024.",
+    "entities": [
+      {"start": 0, "end": 7, "label": "COMPANY"},
+      {"start": 41, "end": 47, "label": "MONEY"},
+      {"start": 65, "end": 80, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "NVIDIA released the GeForce RTX 4090 for $1,599 in September 2022.",
+    "entities": [
+      {"start": 0, "end": 6, "label": "COMPANY"},
+      {"start": 20, "end": 36, "label": "PRODUCT"},
+      {"start": 41, "end": 47, "label": "MONEY"},
+      {"start": 51, "end": 65, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Salesforce acquired Slack for $27.7 billion in July 2021.",
+    "entities": [
+      {"start": 0, "end": 10, "label": "COMPANY"},
+      {"start": 19, "end": 24, "label": "COMPANY"},
+      {"start": 30, "end": 43, "label": "MONEY"},
+      {"start": 47, "end": 56, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Samsung unveiled the Galaxy S24 series starting at $799 at CES January 2024.",
+    "entities": [
+      {"start": 0, "end": 7, "label": "COMPANY"},
+      {"start": 20, "end": 31, "label": "PRODUCT"},
+      {"start": 51, "end": 55, "label": "MONEY"},
+      {"start": 63, "end": 75, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Adobe acquired Figma in a deal valued at $20 billion announced in September 2022.",
+    "entities": [
+      {"start": 0, "end": 5, "label": "COMPANY"},
+      {"start": 15, "end": 20, "label": "COMPANY"},
+      {"start": 41, "end": 51, "label": "MONEY"},
+      {"start": 65, "end": 79, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Shopify Plus plans start at $2,000 per month for enterprise clients.",
+    "entities": [
+      {"start": 0, "end": 12, "label": "PRODUCT"},
+      {"start": 28, "end": 34, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Meta Platforms posted a net loss of $3.67 billion in Q2 2022.",
+    "entities": [
+      {"start": 0, "end": 13, "label": "COMPANY"},
+      {"start": 36, "end": 48, "label": "MONEY"},
+      {"start": 52, "end": 59, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Intel launched the Core i9-14900K processor priced at $589 in October 2023.",
+    "entities": [
+      {"start": 0, "end": 5, "label": "COMPANY"},
+      {"start": 19, "end": 33, "label": "PRODUCT"},
+      {"start": 53, "end": 57, "label": "MONEY"},
+      {"start": 61, "end": 73, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Spotify reported 602 million monthly active users as of Q4 2023.",
+    "entities": [
+      {"start": 0, "end": 7, "label": "COMPANY"},
+      {"start": 56, "end": 63, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "OpenAI released ChatGPT-4 Turbo at $0.01 per 1K input tokens in November 2023.",
+    "entities": [
+      {"start": 0, "end": 6, "label": "COMPANY"},
+      {"start": 16, "end": 25, "label": "PRODUCT"},
+      {"start": 35, "end": 40, "label": "MONEY"},
+      {"start": 63, "end": 76, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Zoom Video Communications generated $4.5 billion in fiscal year 2023.",
+    "entities": [
+      {"start": 0, "end": 26, "label": "COMPANY"},
+      {"start": 37, "end": 48, "label": "MONEY"},
+      {"start": 52, "end": 68, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "HubSpot CRM pricing starts at $45 per month for their Starter plan.",
+    "entities": [
+      {"start": 0, "end": 11, "label": "PRODUCT"},
+      {"start": 30, "end": 33, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Palantir Technologies stock surged 35% in Q3 2023.",
+    "entities": [
+      {"start": 0, "end": 22, "label": "COMPANY"},
+      {"start": 44, "end": 51, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Sony's PlayStation 5 sold 41.7 million units since its November 2020 launch.",
+    "entities": [
+      {"start": 0, "end": 4, "label": "COMPANY"},
+      {"start": 7, "end": 21, "label": "PRODUCT"},
+      {"start": 56, "end": 69, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Stripe processed $817 billion in total payment volume in 2022.",
+    "entities": [
+      {"start": 0, "end": 6, "label": "COMPANY"},
+      {"start": 17, "end": 30, "label": "MONEY"},
+      {"start": 56, "end": 60, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Snowflake went public in September 2020, raising $3.4 billion in its IPO.",
+    "entities": [
+      {"start": 0, "end": 9, "label": "COMPANY"},
+      {"start": 23, "end": 37, "label": "DATE"},
+      {"start": 48, "end": 60, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "AWS Lambda is priced at $0.20 per million requests.",
+    "entities": [
+      {"start": 0, "end": 3, "label": "COMPANY"},
+      {"start": 4, "end": 10, "label": "PRODUCT"},
+      {"start": 23, "end": 28, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Notion raised $275 million at a $10 billion valuation in October 2021.",
+    "entities": [
+      {"start": 0, "end": 6, "label": "COMPANY"},
+      {"start": 14, "end": 26, "label": "MONEY"},
+      {"start": 32, "end": 44, "label": "MONEY"},
+      {"start": 58, "end": 70, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Airbnb reported $2.9 billion in revenue for fiscal year 2021.",
+    "entities": [
+      {"start": 0, "end": 6, "label": "COMPANY"},
+      {"start": 16, "end": 28, "label": "MONEY"},
+      {"start": 45, "end": 61, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "GitHub Copilot is available for $10 per month or $100 annually.",
+    "entities": [
+      {"start": 0, "end": 13, "label": "PRODUCT"},
+      {"start": 32, "end": 35, "label": "MONEY"},
+      {"start": 49, "end": 53, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Databricks raised $500 million in Series H funding in February 2023.",
+    "entities": [
+      {"start": 0, "end": 11, "label": "COMPANY"},
+      {"start": 19, "end": 31, "label": "MONEY"},
+      {"start": 52, "end": 65, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Apple's AirPods Pro 2 launched at $249 in September 2022.",
+    "entities": [
+      {"start": 0, "end": 5, "label": "COMPANY"},
+      {"start": 8, "end": 21, "label": "PRODUCT"},
+      {"start": 34, "end": 38, "label": "MONEY"},
+      {"start": 42, "end": 56, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Cloudflare reported $1.3 billion in revenue for full year 2023.",
+    "entities": [
+      {"start": 0, "end": 10, "label": "COMPANY"},
+      {"start": 20, "end": 32, "label": "MONEY"},
+      {"start": 48, "end": 62, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Figma released FigJam, an online whiteboard, at $3 per editor per month in 2021.",
+    "entities": [
+      {"start": 0, "end": 5, "label": "COMPANY"},
+      {"start": 15, "end": 21, "label": "PRODUCT"},
+      {"start": 48, "end": 50, "label": "MONEY"},
+      {"start": 75, "end": 79, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "ServiceNow achieved $7.25 billion in revenues in fiscal year 2023.",
+    "entities": [
+      {"start": 0, "end": 11, "label": "COMPANY"},
+      {"start": 21, "end": 33, "label": "MONEY"},
+      {"start": 49, "end": 65, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Slack Business+ plan costs $12.50 per person per month.",
+    "entities": [
+      {"start": 0, "end": 16, "label": "PRODUCT"},
+      {"start": 27, "end": 33, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "HashiCorp Terraform raised $175 million in Series D funding in March 2021.",
+    "entities": [
+      {"start": 0, "end": 18, "label": "PRODUCT"},
+      {"start": 26, "end": 38, "label": "MONEY"},
+      {"start": 61, "end": 71, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Twilio acquired Segment for $3.2 billion in November 2020.",
+    "entities": [
+      {"start": 0, "end": 6, "label": "COMPANY"},
+      {"start": 16, "end": 23, "label": "COMPANY"},
+      {"start": 28, "end": 40, "label": "MONEY"},
+      {"start": 44, "end": 57, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "MongoDB Atlas billing starts at $0.10 per hour for M10 clusters.",
+    "entities": [
+      {"start": 0, "end": 13, "label": "PRODUCT"},
+      {"start": 32, "end": 37, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Workday reported $6.6 billion in fiscal year 2023 revenues.",
+    "entities": [
+      {"start": 0, "end": 7, "label": "COMPANY"},
+      {"start": 17, "end": 28, "label": "MONEY"},
+      {"start": 32, "end": 49, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "CrowdStrike Falcon platform pricing begins at $8.99 per endpoint monthly.",
+    "entities": [
+      {"start": 0, "end": 19, "label": "PRODUCT"},
+      {"start": 45, "end": 50, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Zendesk was acquired by Permira for $10.2 billion in June 2022.",
+    "entities": [
+      {"start": 0, "end": 7, "label": "COMPANY"},
+      {"start": 24, "end": 31, "label": "COMPANY"},
+      {"start": 36, "end": 48, "label": "MONEY"},
+      {"start": 52, "end": 61, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Confluent raised $250 million in Series E funding in April 2021.",
+    "entities": [
+      {"start": 0, "end": 9, "label": "COMPANY"},
+      {"start": 17, "end": 29, "label": "MONEY"},
+      {"start": 52, "end": 62, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Google Cloud Vertex AI is priced starting at $0.36 per node hour.",
+    "entities": [
+      {"start": 0, "end": 22, "label": "PRODUCT"},
+      {"start": 44, "end": 49, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Datadog went public in September 2019, raising $648 million in its IPO.",
+    "entities": [
+      {"start": 0, "end": 7, "label": "COMPANY"},
+      {"start": 21, "end": 35, "label": "DATE"},
+      {"start": 46, "end": 58, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Elastic NV reported $865 million in annual recurring revenue in fiscal year 2023.",
+    "entities": [
+      {"start": 0, "end": 10, "label": "COMPANY"},
+      {"start": 19, "end": 31, "label": "MONEY"},
+      {"start": 65, "end": 81, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Atlassian Jira Software Cloud starts at $7.75 per user per month.",
+    "entities": [
+      {"start": 0, "end": 23, "label": "PRODUCT"},
+      {"start": 40, "end": 45, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Snowflake's price-per-credit dropped to $3.00 in Q2 2023.",
+    "entities": [
+      {"start": 0, "end": 9, "label": "COMPANY"},
+      {"start": 41, "end": 46, "label": "MONEY"},
+      {"start": 50, "end": 57, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Intuit QuickBooks Online Plus subscription costs $90 per month.",
+    "entities": [
+      {"start": 0, "end": 24, "label": "PRODUCT"},
+      {"start": 49, "end": 52, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "DocuSign reported $2.5 billion in revenues for fiscal year 2023.",
+    "entities": [
+      {"start": 0, "end": 8, "label": "COMPANY"},
+      {"start": 18, "end": 29, "label": "MONEY"},
+      {"start": 47, "end": 63, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Asana raised $50 million in Series E funding in February 2020.",
+    "entities": [
+      {"start": 0, "end": 5, "label": "COMPANY"},
+      {"start": 13, "end": 24, "label": "MONEY"},
+      {"start": 49, "end": 62, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Palo Alto Networks Prisma Cloud pricing starts at $0.50 per resource per month.",
+    "entities": [
+      {"start": 0, "end": 30, "label": "PRODUCT"},
+      {"start": 50, "end": 55, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "UiPath raised $225 million in Series F funding, valuing it at $7 billion in 2020.",
+    "entities": [
+      {"start": 0, "end": 6, "label": "COMPANY"},
+      {"start": 14, "end": 26, "label": "MONEY"},
+      {"start": 60, "end": 69, "label": "MONEY"},
+      {"start": 73, "end": 77, "label": "DATE"}
+    ]
+  },
+  {
+    "text": "Klaviyo went public in September 2023, raising $345 million at $6.7 billion valuation.",
+    "entities": [
+      {"start": 0, "end": 7, "label": "COMPANY"},
+      {"start": 21, "end": 35, "label": "DATE"},
+      {"start": 45, "end": 57, "label": "MONEY"},
+      {"start": 61, "end": 72, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "AWS EC2 t3.medium instances are priced at $0.0416 per hour.",
+    "entities": [
+      {"start": 0, "end": 7, "label": "PRODUCT"},
+      {"start": 41, "end": 48, "label": "MONEY"}
+    ]
+  },
+  {
+    "text": "Anthropic raised $2.75 billion from Google in October 2023.",
+    "entities": [
+      {"start": 0, "end": 9, "label": "COMPANY"},
+      {"start": 17, "end": 29, "label": "MONEY"},
+      {"start": 35, "end": 41, "label": "COMPANY"},
+      {"start": 45, "end": 57, "label": "DATE"}
+    ]
+  }
+]

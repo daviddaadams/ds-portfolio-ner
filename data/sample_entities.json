@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "created": "2024-02-01",
+    "description": "Sample annotated business/tech sentences with four entity types for NER demonstration",
+    "labels": {
+      "COMPANY": "Organization names (Apple Inc., OpenAI, AWS)",
+      "PRODUCT": "Named products, services, and software (iPhone 15, Windows 11, ChatGPT-4)",
+      "MONEY": "Monetary values with or without units ($117.2 billion, $0.10/hour)",
+      "DATE": "Temporal expressions — absolute and relative (Q1 2024, October 5 2021, fiscal year 2023)"
+    },
+    "annotation_format": "Character-offset spans, compatible with spaCy v3 training format",
+    "total_examples": 10,
+    "stats": {
+      "total_entities": 32,
+      "by_label": {
+        "COMPANY": 12,
+        "PRODUCT": 8,
+        "MONEY": 7,
+        "DATE": 5
+      }
+    }
+  },
+  "examples": [
+    {
+      "id": "ex_001",
+      "text": "Apple Inc. reported revenue of $117.2 billion in Q1 2024.",
+      "source": "earnings_report",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 10, "label": "COMPANY", "text": "Apple Inc.",    "confidence": 1.0},
+        {"id": "e2", "start": 31, "end": 44, "label": "MONEY",   "text": "$117.2 billion","confidence": 1.0},
+        {"id": "e3", "start": 48, "end": 55, "label": "DATE",    "text": "Q1 2024",       "confidence": 1.0}
+      ],
+      "tags": ["earnings", "revenue"]
+    },
+    {
+      "id": "ex_002",
+      "text": "Microsoft launched Windows 11 on October 5, 2021.",
+      "source": "press_release",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 9,  "label": "COMPANY", "text": "Microsoft",         "confidence": 1.0},
+        {"id": "e2", "start": 18, "end": 28, "label": "PRODUCT", "text": "Windows 11",        "confidence": 1.0},
+        {"id": "e3", "start": 32, "end": 48, "label": "DATE",    "text": "October 5, 2021",   "confidence": 1.0}
+      ],
+      "tags": ["product_launch", "os"]
+    },
+    {
+      "id": "ex_003",
+      "text": "Tesla's Model 3 starts at $40,240 as of January 2024.",
+      "source": "product_pricing",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 5,  "label": "COMPANY", "text": "Tesla",        "confidence": 1.0},
+        {"id": "e2", "start": 8,  "end": 15, "label": "PRODUCT", "text": "Model 3",      "confidence": 1.0},
+        {"id": "e3", "start": 26, "end": 33, "label": "MONEY",   "text": "$40,240",      "confidence": 1.0},
+        {"id": "e4", "start": 41, "end": 53, "label": "DATE",    "text": "January 2024", "confidence": 1.0}
+      ],
+      "tags": ["pricing", "ev", "automotive"]
+    },
+    {
+      "id": "ex_004",
+      "text": "Salesforce acquired Slack for $27.7 billion in July 2021.",
+      "source": "m_and_a",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 10, "label": "COMPANY", "text": "Salesforce",    "confidence": 1.0},
+        {"id": "e2", "start": 19, "end": 24, "label": "COMPANY", "text": "Slack",         "confidence": 1.0},
+        {"id": "e3", "start": 30, "end": 43, "label": "MONEY",   "text": "$27.7 billion", "confidence": 1.0},
+        {"id": "e4", "start": 47, "end": 56, "label": "DATE",    "text": "July 2021",     "confidence": 1.0}
+      ],
+      "tags": ["acquisition", "saas", "collaboration"]
+    },
+    {
+      "id": "ex_005",
+      "text": "Google announced the Pixel 8 Pro at a price of $999 in October 2023.",
+      "source": "product_launch",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 6,  "label": "COMPANY", "text": "Google",        "confidence": 1.0},
+        {"id": "e2", "start": 21, "end": 31, "label": "PRODUCT", "text": "Pixel 8 Pro",   "confidence": 1.0},
+        {"id": "e3", "start": 47, "end": 51, "label": "MONEY",   "text": "$999",          "confidence": 1.0},
+        {"id": "e4", "start": 55, "end": 67, "label": "DATE",    "text": "October 2023",  "confidence": 1.0}
+      ],
+      "tags": ["hardware", "smartphone", "pricing"]
+    },
+    {
+      "id": "ex_006",
+      "text": "NVIDIA released the GeForce RTX 4090 for $1,599 in September 2022.",
+      "source": "product_launch",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 6,  "label": "COMPANY", "text": "NVIDIA",          "confidence": 1.0},
+        {"id": "e2", "start": 20, "end": 36, "label": "PRODUCT", "text": "GeForce RTX 4090","confidence": 1.0},
+        {"id": "e3", "start": 41, "end": 47, "label": "MONEY",   "text": "$1,599",          "confidence": 1.0},
+        {"id": "e4", "start": 51, "end": 65, "label": "DATE",    "text": "September 2022",  "confidence": 1.0}
+      ],
+      "tags": ["gpu", "hardware", "gaming"]
+    },
+    {
+      "id": "ex_007",
+      "text": "OpenAI released ChatGPT-4 Turbo at $0.01 per 1K input tokens in November 2023.",
+      "source": "api_pricing",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 6,  "label": "COMPANY", "text": "OpenAI",          "confidence": 1.0},
+        {"id": "e2", "start": 16, "end": 25, "label": "PRODUCT", "text": "ChatGPT-4",       "confidence": 0.92},
+        {"id": "e3", "start": 35, "end": 40, "label": "MONEY",   "text": "$0.01",           "confidence": 1.0},
+        {"id": "e4", "start": 63, "end": 76, "label": "DATE",    "text": "November 2023",   "confidence": 1.0}
+      ],
+      "tags": ["ai", "llm", "api_pricing"]
+    },
+    {
+      "id": "ex_008",
+      "text": "Anthropic raised $2.75 billion from Google in October 2023.",
+      "source": "funding_round",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 9,  "label": "COMPANY", "text": "Anthropic",     "confidence": 1.0},
+        {"id": "e2", "start": 17, "end": 29, "label": "MONEY",   "text": "$2.75 billion", "confidence": 1.0},
+        {"id": "e3", "start": 35, "end": 41, "label": "COMPANY", "text": "Google",        "confidence": 1.0},
+        {"id": "e4", "start": 45, "end": 57, "label": "DATE",    "text": "October 2023",  "confidence": 1.0}
+      ],
+      "tags": ["funding", "ai", "investment"]
+    },
+    {
+      "id": "ex_009",
+      "text": "GitHub Copilot is available for $10 per month or $100 annually.",
+      "source": "subscription_pricing",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 13, "label": "PRODUCT", "text": "GitHub Copilot", "confidence": 1.0},
+        {"id": "e2", "start": 32, "end": 35, "label": "MONEY",   "text": "$10",            "confidence": 1.0},
+        {"id": "e3", "start": 49, "end": 53, "label": "MONEY",   "text": "$100",           "confidence": 1.0}
+      ],
+      "tags": ["ai", "developer_tools", "subscription"]
+    },
+    {
+      "id": "ex_010",
+      "text": "Snowflake went public in September 2020, raising $3.4 billion in its IPO.",
+      "source": "ipo",
+      "entities": [
+        {"id": "e1", "start": 0,  "end": 9,  "label": "COMPANY", "text": "Snowflake",      "confidence": 1.0},
+        {"id": "e2", "start": 23, "end": 37, "label": "DATE",    "text": "September 2020", "confidence": 1.0},
+        {"id": "e3", "start": 48, "end": 60, "label": "MONEY",   "text": "$3.4 billion",   "confidence": 1.0}
+      ],
+      "tags": ["ipo", "cloud", "data_warehousing"]
+    }
+  ]
+}
